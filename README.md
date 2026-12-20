@@ -78,4 +78,5 @@ Todos los datos de los proyectos son ficticios. Son proyectos de portfolio verif
 
 ## Contacto
 
+- LinkedIn: [Alejandro Martínez de León Fabregat](https://www.linkedin.com/in/alejandro-martinez-de-león-fabregat-412623184/)
 - GitHub: [Silver775](https://github.com/Silver775)
